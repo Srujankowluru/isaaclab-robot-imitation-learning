@@ -1,0 +1,17 @@
+{
+  "run": "act_nvidia_stack_human",
+  "steps": 3000,
+  "final_train_loss": 0.20000317692756653,
+  "final_train_l1": 0.1932315081357956,
+  "final_train_eval_l1": 0.1747976139187813,
+  "final_val_l1": 0.6046187186016226,
+  "best_val_l1": 0.5456360151182931,
+  "train_time_s": 70.9,
+  "checkpoint_dir": "outputs/checkpoints/act_nvidia_stack_human",
+  "log": "outputs/metrics/training_log_nvidia_stack_human.csv",
+  "figure": "outputs/figures/training_loss.png",
+  "device": "cuda",
+  "num_parameters": 7423815,
+  "source": "nvidia_isaaclab_human",
+  "synthetic": false
+}

@@ -1,0 +1,14 @@
+[train] act_nvidia_stack_human: 1739 train frames (8 eps), 424 val frames (2 eps), 7.42M params, device=cuda, source=nvidia_isaaclab_human
+[train] step    250  train_loss 1.4064  train_l1 0.5316  train_eval_l1 0.4276  val_l1 0.5537  (6.6s)
+[train] step    500  train_loss 0.6607  train_l1 0.3550  train_eval_l1 0.3253  val_l1 0.5456  (12.9s)
+[train] step    750  train_loss 0.4821  train_l1 0.3409  train_eval_l1 0.2956  val_l1 0.5501  (18.5s)
+[train] step   1000  train_loss 0.3214  train_l1 0.2595  train_eval_l1 0.2502  val_l1 0.5595  (24.4s)
+[train] step   1250  train_loss 0.2723  train_l1 0.2351  train_eval_l1 0.2272  val_l1 0.5700  (30.0s)
+[train] step   1500  train_loss 0.2720  train_l1 0.2450  train_eval_l1 0.2121  val_l1 0.5907  (35.7s)
+[train] step   1750  train_loss 0.2762  train_l1 0.2558  train_eval_l1 0.1985  val_l1 0.5874  (41.4s)
+[train] step   2000  train_loss 0.2188  train_l1 0.2055  train_eval_l1 0.1877  val_l1 0.5917  (47.1s)
+[train] step   2250  train_loss 0.2389  train_l1 0.2285  train_eval_l1 0.1931  val_l1 0.6089  (52.7s)
+[train] step   2500  train_loss 0.2054  train_l1 0.1971  train_eval_l1 0.1786  val_l1 0.6001  (58.4s)
+[train] step   2750  train_loss 0.1952  train_l1 0.1858  train_eval_l1 0.1792  val_l1 0.6038  (64.2s)
+[train] step   3000  train_loss 0.2000  train_l1 0.1932  train_eval_l1 0.1748  val_l1 0.6046  (70.0s)
+[train] done: {"run": "act_nvidia_stack_human", "steps": 3000, "final_train_loss": 0.20000317692756653, "final_train_l1": 0.1932315081357956, "final_train_eval_l1": 0.1747976139187813, "final_val_l1": 0.6046187186016226, "best_val_l1": 0.5456360151182931, "train_time_s": 70.9, "checkpoint_dir": "outputs/checkpoints/act_nvidia_stack_human", "log": "outputs/metrics/training_log_nvidia_stack_human.csv", "figure": "outputs/figures/training_loss.png", "device": "cuda", "num_parameters": 7423815, "source": "nvidia_isaaclab_human", "synthetic": false}

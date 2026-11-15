@@ -1,0 +1,17 @@
+{
+  "run": "act_synthetic_lift",
+  "steps": 3000,
+  "final_train_loss": 0.05145039036870003,
+  "final_train_l1": 0.04234553873538971,
+  "final_train_eval_l1": 0.04611866250634193,
+  "final_val_l1": 0.09464548246985743,
+  "best_val_l1": 0.09464548246985743,
+  "train_time_s": 116.8,
+  "checkpoint_dir": "outputs/checkpoints/act_synthetic_lift",
+  "log": "outputs/metrics/training_log_synthetic_lift.csv",
+  "figure": "outputs/figures/training_loss_synthetic_lift.png",
+  "device": "cuda",
+  "num_parameters": 18720776,
+  "source": "synthetic",
+  "synthetic": true
+}

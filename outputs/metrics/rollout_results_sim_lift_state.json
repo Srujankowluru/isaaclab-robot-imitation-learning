@@ -1,0 +1,90 @@
+{
+  "profile": "sim_lift_state",
+  "checkpoint": "outputs/checkpoints/act_sim_lift_state/best",
+  "task": "IsaacContrib-Lift-Cube-Franka-IK-Abs",
+  "num_episodes": 10,
+  "success_rate": 1.0,
+  "success_criterion": "cube >= 0.1 m above spawn for 10 steps",
+  "episodes": [
+    {
+      "episode": 0,
+      "outcome": "success",
+      "steps": 78,
+      "max_lift_m": 0.15724441409111023,
+      "closest_eef_to_cube_m": 0.01981108821928501,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 1,
+      "outcome": "success",
+      "steps": 74,
+      "max_lift_m": 0.22739434242248535,
+      "closest_eef_to_cube_m": 0.02092100866138935,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 2,
+      "outcome": "success",
+      "steps": 72,
+      "max_lift_m": 0.25665977597236633,
+      "closest_eef_to_cube_m": 0.020038491114974022,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 3,
+      "outcome": "success",
+      "steps": 72,
+      "max_lift_m": 0.2596013844013214,
+      "closest_eef_to_cube_m": 0.019869625568389893,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 4,
+      "outcome": "success",
+      "steps": 81,
+      "max_lift_m": 0.15659046173095703,
+      "closest_eef_to_cube_m": 0.019726848229765892,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 5,
+      "outcome": "success",
+      "steps": 74,
+      "max_lift_m": 0.2008761465549469,
+      "closest_eef_to_cube_m": 0.020278066396713257,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 6,
+      "outcome": "success",
+      "steps": 73,
+      "max_lift_m": 0.23862043023109436,
+      "closest_eef_to_cube_m": 0.020046990364789963,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 7,
+      "outcome": "success",
+      "steps": 73,
+      "max_lift_m": 0.2341386377811432,
+      "closest_eef_to_cube_m": 0.01940131187438965,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 8,
+      "outcome": "success",
+      "steps": 73,
+      "max_lift_m": 0.2210468053817749,
+      "closest_eef_to_cube_m": 0.019126243889331818,
+      "min_gripper_cmd": -1.0
+    },
+    {
+      "episode": 9,
+      "outcome": "success",
+      "steps": 73,
+      "max_lift_m": 0.20537316799163818,
+      "closest_eef_to_cube_m": 0.020223012194037437,
+      "min_gripper_cmd": -1.0
+    }
+  ]
+}

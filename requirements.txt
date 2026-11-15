@@ -1,0 +1,15 @@
+# Offline pipeline (dataset processing, ACT training/evaluation, tests). Python 3.12.
+# PyTorch with CUDA 13.0 (matches Isaac Lab 3.0); install it first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+torch>=2.7,<2.16
+torchvision>=0.22,<0.30
+lerobot[dataset]==0.7.0
+h5py>=3.10
+numpy>=2.0,<2.3
+matplotlib>=3.8
+pyyaml>=6.0
+pillow>=10.0
+pytest>=8.0
+
+# Simulation (simulation/*.py) additionally needs Isaac Lab 3.0.0 + Isaac Sim 6.2,
+# installed separately - see INSTALLATION.md. Not installable from this file.

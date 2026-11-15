@@ -1,0 +1,1185 @@
+{
+  "passed": true,
+  "num_checks": 230,
+  "num_failed": 0,
+  "failed": [],
+  "summary": {
+    "root": "/home/ram.kowluru/Desktop/p2/data/lerobot/sim_lift_state",
+    "source": "isaaclab_scripted",
+    "synthetic": false,
+    "episodes": 20,
+    "frames": 1993,
+    "episode_length_min_mean_max": [
+      98,
+      99.65,
+      103
+    ],
+    "features": {
+      "observation.state": [
+        9
+      ],
+      "action": [
+        8
+      ],
+      "observation.environment_state": [
+        6
+      ]
+    },
+    "split": {
+      "train": 16,
+      "val": 4
+    }
+  },
+  "checks": [
+    {
+      "check": "provenance.json present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "split.json present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "feature observation.state present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "feature action present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fps matches config",
+      "passed": true,
+      "detail": "info.fps=50 config=50"
+    },
+    {
+      "check": "episode count matches metadata",
+      "passed": true,
+      "detail": "20"
+    },
+    {
+      "check": "frame count matches metadata",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep0 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep0 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep0 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep0 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep0 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep0 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep0 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep0 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep0 length >= 20",
+      "passed": true,
+      "detail": "98"
+    },
+    {
+      "check": "ep0 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep0 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep1 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep1 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep1 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep1 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep1 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep1 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep1 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep1 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep1 length >= 20",
+      "passed": true,
+      "detail": "103"
+    },
+    {
+      "check": "ep1 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep1 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep2 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep2 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep2 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep2 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep2 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep2 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep2 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep2 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep2 length >= 20",
+      "passed": true,
+      "detail": "100"
+    },
+    {
+      "check": "ep2 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep2 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep3 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep3 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep3 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep3 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep3 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep3 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep3 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep3 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep3 length >= 20",
+      "passed": true,
+      "detail": "99"
+    },
+    {
+      "check": "ep3 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep3 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep4 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep4 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep4 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep4 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep4 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep4 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep4 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep4 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep4 length >= 20",
+      "passed": true,
+      "detail": "99"
+    },
+    {
+      "check": "ep4 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep4 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep5 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep5 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep5 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep5 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep5 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep5 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep5 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep5 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep5 length >= 20",
+      "passed": true,
+      "detail": "99"
+    },
+    {
+      "check": "ep5 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep5 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep6 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep6 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep6 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep6 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep6 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep6 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep6 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep6 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep6 length >= 20",
+      "passed": true,
+      "detail": "99"
+    },
+    {
+      "check": "ep6 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep6 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep7 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep7 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep7 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep7 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep7 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep7 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep7 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep7 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep7 length >= 20",
+      "passed": true,
+      "detail": "99"
+    },
+    {
+      "check": "ep7 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep7 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep8 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep8 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep8 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep8 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep8 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep8 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep8 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep8 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep8 length >= 20",
+      "passed": true,
+      "detail": "99"
+    },
+    {
+      "check": "ep8 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep8 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep9 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep9 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep9 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep9 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep9 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep9 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep9 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep9 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep9 length >= 20",
+      "passed": true,
+      "detail": "102"
+    },
+    {
+      "check": "ep9 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep9 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep10 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep10 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep10 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep10 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep10 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep10 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep10 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep10 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep10 length >= 20",
+      "passed": true,
+      "detail": "101"
+    },
+    {
+      "check": "ep10 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep10 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep11 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep11 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep11 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep11 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep11 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep11 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep11 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep11 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep11 length >= 20",
+      "passed": true,
+      "detail": "100"
+    },
+    {
+      "check": "ep11 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep11 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep12 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep12 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep12 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep12 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep12 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep12 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep12 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep12 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep12 length >= 20",
+      "passed": true,
+      "detail": "98"
+    },
+    {
+      "check": "ep12 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep12 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep13 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep13 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep13 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep13 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep13 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep13 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep13 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep13 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep13 length >= 20",
+      "passed": true,
+      "detail": "99"
+    },
+    {
+      "check": "ep13 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep13 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep14 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep14 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep14 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep14 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep14 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep14 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep14 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep14 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep14 length >= 20",
+      "passed": true,
+      "detail": "102"
+    },
+    {
+      "check": "ep14 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep14 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep15 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep15 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep15 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep15 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep15 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep15 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep15 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep15 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep15 length >= 20",
+      "passed": true,
+      "detail": "98"
+    },
+    {
+      "check": "ep15 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep15 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep16 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep16 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep16 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep16 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep16 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep16 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep16 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep16 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep16 length >= 20",
+      "passed": true,
+      "detail": "99"
+    },
+    {
+      "check": "ep16 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep16 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep17 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep17 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep17 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep17 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep17 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep17 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep17 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep17 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep17 length >= 20",
+      "passed": true,
+      "detail": "100"
+    },
+    {
+      "check": "ep17 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep17 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep18 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep18 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep18 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep18 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep18 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep18 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep18 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep18 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep18 length >= 20",
+      "passed": true,
+      "detail": "98"
+    },
+    {
+      "check": "ep18 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep18 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "ep19 observation.state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep19 observation.state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep19 observation.environment_state same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep19 observation.environment_state no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep19 action same length as action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep19 action no NaN/Inf",
+      "passed": true,
+      "detail": "0 bad values"
+    },
+    {
+      "check": "ep19 frame_index contiguous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep19 timestamps 1/fps",
+      "passed": true,
+      "detail": "dt range 0.02000..0.02000"
+    },
+    {
+      "check": "ep19 length >= 20",
+      "passed": true,
+      "detail": "101"
+    },
+    {
+      "check": "ep19 action not all zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ep19 eef_quat unit norm",
+      "passed": true,
+      "detail": "norm range 1.0000..1.0000"
+    },
+    {
+      "check": "split train/val disjoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "split covers all episodes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "split has val episodes",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

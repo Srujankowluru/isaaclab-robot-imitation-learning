@@ -1,0 +1,17 @@
+{
+  "run": "act_sim_lift_vision",
+  "steps": 2000,
+  "final_train_loss": 0.042452290654182434,
+  "final_train_l1": 0.02477280981838703,
+  "final_train_eval_l1": 0.01785523947328329,
+  "final_val_l1": 0.029388445968690672,
+  "best_val_l1": 0.02765822476873123,
+  "train_time_s": 76.5,
+  "checkpoint_dir": "outputs/checkpoints/act_sim_lift_vision",
+  "log": "outputs/metrics/training_log_sim_lift_vision.csv",
+  "figure": "outputs/figures/training_loss_sim_lift_vision.png",
+  "device": "cuda",
+  "num_parameters": 18712584,
+  "source": "isaaclab_scripted",
+  "synthetic": false
+}
