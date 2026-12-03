@@ -1,0 +1,157 @@
+{
+  "profile": "sim_lift_state",
+  "checkpoint": "outputs/checkpoints/act_sim_lift_state/best",
+  "checkpoint_step": 2750,
+  "source": "isaaclab_scripted",
+  "synthetic": false,
+  "num_val_episodes": 4,
+  "num_val_frames": 399,
+  "val_l1_normalised": 0.013550227029449809,
+  "policy_mae_per_dim": [
+    0.0,
+    0.0,
+    0.008914071863769989,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.03062585423548301
+  ],
+  "policy_rmse_per_dim": [
+    0.0,
+    0.0,
+    0.027379051272279673,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1905739668079155
+  ],
+  "policy_mae_per_horizon": [
+    0.004100125857201734,
+    0.003498630312896228,
+    0.0034647682012366064,
+    0.003336370951503284,
+    0.00346921173753533,
+    0.0042213677762857685,
+    0.004349143362293641,
+    0.004525761239260757,
+    0.004890586372607005,
+    0.005430402894845596,
+    0.005273985234154051,
+    0.006503536860445436,
+    0.006314127131543014,
+    0.005053314164291627,
+    0.004534575158225117,
+    0.0048299086318628805,
+    0.0053790571849181585,
+    0.007695474801163029,
+    0.006629245119334543,
+    0.006609217888003809
+  ],
+  "policy_chunk_mae": 0.004942490762406625,
+  "first_action_mae": 0.004102463323079589,
+  "baseline_mae_per_dim": [
+    0.0,
+    0.0,
+    0.10827079257866665,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.9881384766810358
+  ],
+  "baseline_mae": 0.1370511586574628,
+  "simulator_rollout": {
+    "profile": "sim_lift_state",
+    "checkpoint": "outputs/checkpoints/act_sim_lift_state/best",
+    "task": "IsaacContrib-Lift-Cube-Franka-IK-Abs",
+    "num_episodes": 10,
+    "success_rate": 1.0,
+    "success_criterion": "cube >= 0.1 m above spawn for 10 steps",
+    "episodes": [
+      {
+        "episode": 0,
+        "outcome": "success",
+        "steps": 78,
+        "max_lift_m": 0.15724441409111023,
+        "closest_eef_to_cube_m": 0.01981108821928501,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 1,
+        "outcome": "success",
+        "steps": 74,
+        "max_lift_m": 0.22739434242248535,
+        "closest_eef_to_cube_m": 0.02092100866138935,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 2,
+        "outcome": "success",
+        "steps": 72,
+        "max_lift_m": 0.25665977597236633,
+        "closest_eef_to_cube_m": 0.020038491114974022,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 3,
+        "outcome": "success",
+        "steps": 72,
+        "max_lift_m": 0.2596013844013214,
+        "closest_eef_to_cube_m": 0.019869625568389893,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 4,
+        "outcome": "success",
+        "steps": 81,
+        "max_lift_m": 0.15659046173095703,
+        "closest_eef_to_cube_m": 0.019726848229765892,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 5,
+        "outcome": "success",
+        "steps": 74,
+        "max_lift_m": 0.2008761465549469,
+        "closest_eef_to_cube_m": 0.020278066396713257,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 6,
+        "outcome": "success",
+        "steps": 73,
+        "max_lift_m": 0.23862043023109436,
+        "closest_eef_to_cube_m": 0.020046990364789963,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 7,
+        "outcome": "success",
+        "steps": 73,
+        "max_lift_m": 0.2341386377811432,
+        "closest_eef_to_cube_m": 0.01940131187438965,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 8,
+        "outcome": "success",
+        "steps": 73,
+        "max_lift_m": 0.2210468053817749,
+        "closest_eef_to_cube_m": 0.019126243889331818,
+        "min_gripper_cmd": -1.0
+      },
+      {
+        "episode": 9,
+        "outcome": "success",
+        "steps": 73,
+        "max_lift_m": 0.20537316799163818,
+        "closest_eef_to_cube_m": 0.020223012194037437,
+        "min_gripper_cmd": -1.0
+      }
+    ],
+    "status": "ran"
+  },
+  "note": "Offline, open-loop metrics on recorded observations. They do not measure closed-loop task success."
+}

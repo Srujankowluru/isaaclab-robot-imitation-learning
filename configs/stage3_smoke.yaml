@@ -1,0 +1,56 @@
+# Stage 3 GPU smoke test: the 5-attempt rule-v2 dataset, same ACT size/batch as configs/training.yaml. Outputs go to *_smoke dirs.
+profile: stage3_smoke_vis_both
+profiles:
+  stage3_smoke_vis_both:
+    raw_hdf5: data/raw/smoke_vertical_lift_v2/sim_lift_vertical_v2_5attempts.hdf5
+    root: data/lerobot_smoke/vertical_v2_lift_vis_both
+    repo_id: local/stage3_smoke_vis_both
+    fps: 50
+    task: Lift the cube.
+    state_keys:
+    - eef_pos
+    - eef_quat
+    - finger_pos
+    env_state_keys: []
+    image_keys:
+    - table_cam
+    - wrist_cam
+    observation_mode: visual
+    vertical_lift_fixed_z: 0.3
+    vertical_lift_close_distance: 0.01
+    vertical_lift_carry_distance: 0.025
+    vertical_lift_shut_below: 0.03
+    vertical_lift_grasp_min: 0.02
+split:
+  val_fraction: 0.2
+  seed: 0
+policy:
+  chunk_size: 20
+  n_action_steps: 20
+  dim_model: 256
+  n_heads: 8
+  dim_feedforward: 1024
+  n_encoder_layers: 4
+  n_decoder_layers: 1
+  n_vae_encoder_layers: 4
+  latent_dim: 32
+  use_vae: true
+  kl_weight: 10.0
+  dropout: 0.1
+  vision_backbone: resnet18
+  pretrained_backbone_weights: null
+  optimizer_lr: 0.0001
+  optimizer_lr_backbone: 1.0e-05
+  optimizer_weight_decay: 0.0001
+train:
+  steps: 200
+  batch_size: 32
+  num_workers: 2
+  eval_every: 50
+  save_every: 100
+  grad_clip_norm: 10.0
+  seed: 0
+  device: auto
+  output_dir: outputs/checkpoints_smoke
+  metrics_dir: outputs/metrics/stage3_smoke
+  figures_dir: outputs/figures/stage3_smoke

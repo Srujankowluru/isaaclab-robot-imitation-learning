@@ -1,0 +1,138 @@
+{
+  "rows": [
+    {
+      "seed": "s0",
+      "condition": "none",
+      "successes": 9,
+      "episodes": 20,
+      "rate": 0.45,
+      "wilson95": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "categories": {
+        "success": 9,
+        "no_grasp_attempt": 11
+      },
+      "mean_gripper_close_fraction": 0.0892085528092282,
+      "median_closest_failed_mm": 10.553578846156597
+    },
+    {
+      "seed": "s0",
+      "condition": "black",
+      "successes": 0,
+      "episodes": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 20
+      },
+      "mean_gripper_close_fraction": 1.0,
+      "median_closest_failed_mm": 348.53610396385193
+    },
+    {
+      "seed": "s0",
+      "condition": "other_scene",
+      "successes": 0,
+      "episodes": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 20
+      },
+      "mean_gripper_close_fraction": 0.1918,
+      "median_closest_failed_mm": 151.98437869548798
+    },
+    {
+      "seed": "s0",
+      "condition": "swap_cameras",
+      "successes": 0,
+      "episodes": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 14,
+        "no_grasp_attempt": 6
+      },
+      "mean_gripper_close_fraction": 0.057199999999999994,
+      "median_closest_failed_mm": 62.60308437049389
+    },
+    {
+      "seed": "s1",
+      "condition": "none",
+      "successes": 13,
+      "episodes": 20,
+      "rate": 0.65,
+      "wilson95": [
+        0.43285051021946463,
+        0.8188104521320554
+      ],
+      "categories": {
+        "no_grasp_attempt": 7,
+        "success": 13
+      },
+      "mean_gripper_close_fraction": 0.15015578224148848,
+      "median_closest_failed_mm": 6.814874708652496
+    },
+    {
+      "seed": "s1",
+      "condition": "black",
+      "successes": 0,
+      "episodes": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 20
+      },
+      "mean_gripper_close_fraction": 0.252,
+      "median_closest_failed_mm": 263.46880197525024
+    },
+    {
+      "seed": "s1",
+      "condition": "other_scene",
+      "successes": 0,
+      "episodes": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 18,
+        "no_grasp_attempt": 2
+      },
+      "mean_gripper_close_fraction": 0.3624,
+      "median_closest_failed_mm": 177.81267315149307
+    },
+    {
+      "seed": "s1",
+      "condition": "swap_cameras",
+      "successes": 4,
+      "episodes": 20,
+      "rate": 0.2,
+      "wilson95": [
+        0.0806563532712,
+        0.41602172202575993
+      ],
+      "categories": {
+        "no_grasp_attempt": 11,
+        "never_approached": 5,
+        "success": 4
+      },
+      "mean_gripper_close_fraction": 0.044326701259617615,
+      "median_closest_failed_mm": 29.811709187924862
+    }
+  ]
+}

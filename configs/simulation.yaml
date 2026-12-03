@@ -1,0 +1,106 @@
+# Simulation + demonstration-collection configuration.
+# Verified against Isaac Lab v3.0.0 source (task registry, camera API) on 2026-11-14.
+
+versions:
+  isaaclab: "3.0.0"          # release/3.0.0, targets Isaac Sim 6.2
+  isaacsim: "6.2"
+  python: "3.12"
+
+task:
+  # Classic Franka cube-lift task with absolute end-effector pose control (IK).
+  # Registered in isaaclab_tasks/contrib/lift/config/franka/__init__.py.
+  id: IsaacContrib-Lift-Cube-Franka-IK-Abs
+  num_envs: 1
+  physics: isaacsim_physx     # PhysX inside Isaac Sim (needed for the RTX camera)
+  device: cuda:0
+  # Task timing from LiftEnvCfg: sim.dt = 0.01 s, decimation = 2  -> 50 Hz control.
+  fps: 50
+  episode_length_s: 5.0
+  # Action layout of the IK-Abs task: [ee_pos(3), ee_quat_xyzw(4), gripper(1)]
+  action_dim: 8
+
+camera:
+  # Fixed table camera added on top of the stock Lift scene.
+  # Pose copied from the official IsaacContrib-Stack-Cube-Franka-IK-Rel-Visuomotor table_cam.
+  name: table_cam
+  width: 128
+  height: 128
+  pos: [1.0, 0.0, 0.4]
+  rot_xyzw: [-0.61237, -0.61237, 0.35355, 0.35355]
+  convention: ros
+  focal_length: 24.0
+  horizontal_aperture: 20.955
+  clipping_range: [0.1, 2.0]
+
+# Optional second camera on the hand. Pose and optics copied from the official visuomotor stacking
+# task (`wrist_cam` in IsaacContrib-Stack-Cube-Franka-IK-Rel-Visuomotor), image size reduced to match the
+# table camera. Off by default; `collect_demonstrations.py --wrist-camera` / `launch_simulation.py
+# --wrist-camera` turn it on. NOT yet rendered or run in the simulator from this repository.
+wrist_camera:
+  enabled: false
+  name: wrist_cam
+  width: 128
+  height: 128
+  prim_path: "{ENV_REGEX_NS}/Robot/(Geometry/.*/)?panda_hand/wrist_cam"
+  pos: [0.13, 0.0, -0.15]
+  rot_xyzw: [0.03701, 0.03701, -0.70614, -0.70614]
+  convention: ros
+  focal_length: 24.0
+  horizontal_aperture: 20.955
+  clipping_range: [0.1, 2.0]
+
+# Cube spawn regions: offsets [m] added to the cube's default position (0.5, 0.0, 0.055) at every reset.
+# The stock task samples x in (-0.1, 0.1), y in (-0.25, 0.25). `train` is the narrower region the visual
+# policies are trained on; `heldout_interp` is the same region with fresh random seeds (new positions,
+# same distribution); `heldout_far` lies outside it (extrapolation).
+spawn:
+  train:           {x: [-0.10, 0.10], y: [-0.15, 0.15]}
+  heldout_interp:  {x: [-0.10, 0.10], y: [-0.15, 0.15]}
+  heldout_far:     {x: [-0.10, 0.10], y: [0.15, 0.25]}
+  stock:           {x: [-0.10, 0.10], y: [-0.25, 0.25]}
+
+# Build-time scene variation for robustness evaluation, chosen per launch (`--light-intensity`,
+# `--table-cam-shift`). The stock dome light is 3000. These change the rendered image only; they do not
+# randomise per episode.
+variation:
+  default_light_intensity: 3000.0
+
+# Fixed lift height [m] used by the visual profiles and the `vertical_lift` teacher. It is the height of the end-effector
+# TCP (the same `eef_pos` that is recorded) in the ENVIRONMENT frame: origin at the robot base on the table plane, z up, the same
+# frame as `object_pos` and as the IK-Abs position command (the collector stores the measured origin and robot root in the
+# HDF5 attribute `frame_info`). It is NOT a cube height: the cube hangs a few cm below the TCP. The cube spawns at z = 0.055
+# and settles to 0.021 on the table; success needs it >= 0.155 above the first recorded height, which happens before the hand
+# gets near 0.30, so recorded episodes end with the hand at about 0.25 m and the 0.30 is a command set-point.
+lift_z: 0.30
+
+# Thresholds of the pick-and-vertical-lift rule (dataset/lift_rule.py). The training profiles repeat them as
+# `vertical_lift_*` keys; tests/test_visual_experiments.py checks that both agree.
+lift_rule:
+  close_distance: 0.010     # [m] hand to cube centre at which the fingers are told to close (the original teacher closed at 0.01)
+  carry_distance: 0.025     # [m] cube still counts as in the hand within this distance of the TCP
+  shut_below: 0.03          # [m] mean finger opening below which the fingers have closed
+  grasp_min: 0.020          # [m] below this the fingers closed on nothing (a 4.1 cm cube stops them at 0.024)
+
+# Keys written for every step in the raw HDF5 (Isaac Lab recorder-compatible layout).
+recorded_observations:
+  joint_pos: 9        # 7 arm + 2 finger joints [rad, m]
+  joint_vel: 9
+  eef_pos: 3          # TCP position in env frame [m]
+  eef_quat: 4         # TCP orientation (xyzw)
+  object_pos: 3       # cube position in env frame [m]
+  target_pos: 3       # commanded lift target in env frame [m]
+
+collection:
+  mode: scripted                   # scripted state machine (adapted from Isaac Lab lift_cube_sm.py)
+  num_episodes: 50
+  max_attempts: 100
+  output_hdf5: data/raw/sim_lift_scripted_demos.hdf5
+  save_failed: false
+  success_lift_height: 0.10        # cube must rise >= 10 cm above its spawn height ...
+  success_hold_steps: 10           # ... for this many consecutive control steps
+  position_threshold: 0.01         # [m] state-machine waypoint tolerance
+  seed: 0
+
+rollout:
+  num_episodes: 20
+  output_json: outputs/metrics/rollout_results.json

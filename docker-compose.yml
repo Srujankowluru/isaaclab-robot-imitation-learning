@@ -1,0 +1,11 @@
+# Offline pipeline in a CPU container. The simulator is not included (see Dockerfile).
+#   docker compose run --rm pipeline              # make all (NVIDIA profile, CPU)
+#   docker compose run --rm pipeline make test
+services:
+  pipeline:
+    build: .
+    working_dir: /app
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+    command: ["make", "all"]

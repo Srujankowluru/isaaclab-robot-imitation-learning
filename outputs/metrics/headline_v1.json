@@ -1,0 +1,819 @@
+{
+  "rows": [
+    {
+      "run": "priv_state_s0",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 0,
+      "best_step": 2750,
+      "best_val_l1": 0.03381715170297764,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 1,
+        "no_grasp_attempt": 19
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0392,
+      "failed_min_hand_cube_m": 0.008243515156209469,
+      "failed_median_closest_m": 0.013469145633280277,
+      "rollout_wall_time_s": 201.1,
+      "rollout_launch_wall_s": 215.9,
+      "rollout_peak_gpu_mib": 3062,
+      "train_time_s": 56.8,
+      "train_peak_vram_mb": 227.7,
+      "observation_mode": "privileged",
+      "privileged_inputs": [
+        "object_pos"
+      ],
+      "videos": [
+        "outputs/videos/priv_state_s0__heldout_interp__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/priv_state_s0__heldout_interp__none__replan/episode16_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "priv_state_s0",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 0,
+      "best_step": 2750,
+      "best_val_l1": 0.03381715170297764,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 15,
+        "no_grasp_attempt": 4,
+        "missed_grasp": 1
+      },
+      "episodes_with_close_cmd_near_cube": 1,
+      "mean_close_cmd_fraction": 0.4602,
+      "failed_min_hand_cube_m": 0.016554171219468117,
+      "failed_median_closest_m": 0.0419138427823782,
+      "rollout_wall_time_s": 204.1,
+      "rollout_launch_wall_s": 217.5,
+      "rollout_peak_gpu_mib": 3062,
+      "train_time_s": 56.8,
+      "train_peak_vram_mb": 227.7,
+      "observation_mode": "privileged",
+      "privileged_inputs": [
+        "object_pos"
+      ],
+      "videos": [
+        "outputs/videos/priv_state_s0__heldout_far__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/priv_state_s0__heldout_far__none__replan/episode01_never_approached.mp4",
+        "outputs/videos/priv_state_s0__heldout_far__none__replan/episode09_missed_grasp.mp4"
+      ]
+    },
+    {
+      "run": "priv_state_s1",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 1,
+      "best_step": 3000,
+      "best_val_l1": 0.03209123840336318,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "no_grasp_attempt": 20
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.014745139516890049,
+      "failed_median_closest_m": 0.01668735034763813,
+      "rollout_wall_time_s": 197.8,
+      "rollout_launch_wall_s": 211.2,
+      "rollout_peak_gpu_mib": 3062,
+      "train_time_s": 55.2,
+      "train_peak_vram_mb": 227.7,
+      "observation_mode": "privileged",
+      "privileged_inputs": [
+        "object_pos"
+      ],
+      "videos": [
+        "outputs/videos/priv_state_s1__heldout_interp__none__replan/episode00_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "priv_state_s1",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 1,
+      "best_step": 3000,
+      "best_val_l1": 0.03209123840336318,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 2,
+        "no_grasp_attempt": 18
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0786,
+      "failed_min_hand_cube_m": 0.017917951568961143,
+      "failed_median_closest_m": 0.027562596835196018,
+      "rollout_wall_time_s": 200.4,
+      "rollout_launch_wall_s": 213.7,
+      "rollout_peak_gpu_mib": 3062,
+      "train_time_s": 55.2,
+      "train_peak_vram_mb": 227.7,
+      "observation_mode": "privileged",
+      "privileged_inputs": [
+        "object_pos"
+      ],
+      "videos": [
+        "outputs/videos/priv_state_s1__heldout_far__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/priv_state_s1__heldout_far__none__replan/episode02_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "priv_state_s2",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 2,
+      "best_step": 2500,
+      "best_val_l1": 0.031979786047325445,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "no_grasp_attempt": 20
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.009015225805342197,
+      "failed_median_closest_m": 0.015005146618932486,
+      "rollout_wall_time_s": 200.4,
+      "rollout_launch_wall_s": 213.6,
+      "rollout_peak_gpu_mib": 3062,
+      "train_time_s": 55.6,
+      "train_peak_vram_mb": 227.7,
+      "observation_mode": "privileged",
+      "privileged_inputs": [
+        "object_pos"
+      ],
+      "videos": [
+        "outputs/videos/priv_state_s2__heldout_interp__none__replan/episode00_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "priv_state_s2",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 2,
+      "best_step": 2500,
+      "best_val_l1": 0.031979786047325445,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 13,
+        "no_grasp_attempt": 4,
+        "missed_grasp": 3
+      },
+      "episodes_with_close_cmd_near_cube": 3,
+      "mean_close_cmd_fraction": 0.5900000000000001,
+      "failed_min_hand_cube_m": 0.008765291422605515,
+      "failed_median_closest_m": 0.05381982773542404,
+      "rollout_wall_time_s": 205.3,
+      "rollout_launch_wall_s": 218.6,
+      "rollout_peak_gpu_mib": 2982,
+      "train_time_s": 55.6,
+      "train_peak_vram_mb": 227.7,
+      "observation_mode": "privileged",
+      "privileged_inputs": [
+        "object_pos"
+      ],
+      "videos": [
+        "outputs/videos/priv_state_s2__heldout_far__none__replan/episode00_never_approached.mp4",
+        "outputs/videos/priv_state_s2__heldout_far__none__replan/episode01_missed_grasp.mp4",
+        "outputs/videos/priv_state_s2__heldout_far__none__replan/episode05_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "vis_table_s0",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 0,
+      "best_step": 3000,
+      "best_val_l1": 0.033789054308297664,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "no_grasp_attempt": 20
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.004246552009135485,
+      "failed_median_closest_m": 0.010127683635801077,
+      "rollout_wall_time_s": 238.2,
+      "rollout_launch_wall_s": 251.7,
+      "rollout_peak_gpu_mib": 3076,
+      "train_time_s": 121.9,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_table_s0__heldout_interp__none__replan/episode00_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "vis_table_s0",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 0,
+      "best_step": 3000,
+      "best_val_l1": 0.033789054308297664,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 16,
+        "missed_grasp": 4
+      },
+      "episodes_with_close_cmd_near_cube": 4,
+      "mean_close_cmd_fraction": 0.3062,
+      "failed_min_hand_cube_m": 0.035555530339479446,
+      "failed_median_closest_m": 0.09642281010746956,
+      "rollout_wall_time_s": 237.8,
+      "rollout_launch_wall_s": 251.1,
+      "rollout_peak_gpu_mib": 3076,
+      "train_time_s": 121.9,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_table_s0__heldout_far__none__replan/episode00_missed_grasp.mp4",
+        "outputs/videos/vis_table_s0__heldout_far__none__replan/episode01_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "vis_table_s1",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 1,
+      "best_step": 2500,
+      "best_val_l1": 0.03266203139575391,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "no_grasp_attempt": 20
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.0010752654634416103,
+      "failed_median_closest_m": 0.00740889529697597,
+      "rollout_wall_time_s": 239.2,
+      "rollout_launch_wall_s": 252.7,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 120.9,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_table_s1__heldout_interp__none__replan/episode00_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "vis_table_s1",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 1,
+      "best_step": 2500,
+      "best_val_l1": 0.03266203139575391,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 9,
+        "no_grasp_attempt": 11
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.0016865009674802423,
+      "failed_median_closest_m": 0.029609370045363903,
+      "rollout_wall_time_s": 239.5,
+      "rollout_launch_wall_s": 253.0,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 120.9,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_table_s1__heldout_far__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/vis_table_s1__heldout_far__none__replan/episode01_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "vis_table_s2",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 2,
+      "best_step": 2750,
+      "best_val_l1": 0.029598837225507407,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "no_grasp_attempt": 20
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.008446468971669674,
+      "failed_median_closest_m": 0.01662821974605322,
+      "rollout_wall_time_s": 239.1,
+      "rollout_launch_wall_s": 252.5,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 121.8,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_table_s2__heldout_interp__none__replan/episode00_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "vis_table_s2",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 2,
+      "best_step": 2750,
+      "best_val_l1": 0.029598837225507407,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 18,
+        "missed_grasp": 2
+      },
+      "episodes_with_close_cmd_near_cube": 2,
+      "mean_close_cmd_fraction": 0.19840000000000002,
+      "failed_min_hand_cube_m": 0.03695592284202576,
+      "failed_median_closest_m": 0.09429962188005447,
+      "rollout_wall_time_s": 237.8,
+      "rollout_launch_wall_s": 251.4,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 121.8,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_table_s2__heldout_far__none__replan/episode00_never_approached.mp4",
+        "outputs/videos/vis_table_s2__heldout_far__none__replan/episode05_missed_grasp.mp4"
+      ]
+    },
+    {
+      "run": "vis_both_s0",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 0,
+      "best_step": 3000,
+      "best_val_l1": 0.025131365641872835,
+      "episodes": 20,
+      "successes": 9,
+      "rate": 0.45,
+      "wilson95": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "categories": {
+        "success": 9,
+        "no_grasp_attempt": 11
+      },
+      "episodes_with_close_cmd_near_cube": 9,
+      "mean_close_cmd_fraction": null,
+      "failed_min_hand_cube_m": 0.005403331480920315,
+      "failed_median_closest_m": 0.010553578846156597,
+      "rollout_wall_time_s": null,
+      "rollout_launch_wall_s": null,
+      "rollout_peak_gpu_mib": null,
+      "train_time_s": 188.2,
+      "train_peak_vram_mb": 742.8,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": []
+    },
+    {
+      "run": "vis_both_s0",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 0,
+      "best_step": 3000,
+      "best_val_l1": 0.025131365641872835,
+      "episodes": 20,
+      "successes": 4,
+      "rate": 0.2,
+      "wilson95": [
+        0.0806563532712,
+        0.41602172202575993
+      ],
+      "categories": {
+        "success": 4,
+        "never_approached": 4,
+        "no_grasp_attempt": 12
+      },
+      "episodes_with_close_cmd_near_cube": 4,
+      "mean_close_cmd_fraction": 0.028251391424857778,
+      "failed_min_hand_cube_m": 0.00801731739193201,
+      "failed_median_closest_m": 0.015209045261144638,
+      "rollout_wall_time_s": 328.0,
+      "rollout_launch_wall_s": 341.5,
+      "rollout_peak_gpu_mib": 3156,
+      "train_time_s": 188.2,
+      "train_peak_vram_mb": 742.8,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_both_s0__heldout_far__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/vis_both_s0__heldout_far__none__replan/episode01_never_approached.mp4",
+        "outputs/videos/vis_both_s0__heldout_far__none__replan/episode10_success.mp4"
+      ]
+    },
+    {
+      "run": "vis_both_s1",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 1,
+      "best_step": 2500,
+      "best_val_l1": 0.023434008758964515,
+      "episodes": 20,
+      "successes": 13,
+      "rate": 0.65,
+      "wilson95": [
+        0.43285051021946463,
+        0.8188104521320554
+      ],
+      "categories": {
+        "success": 13,
+        "no_grasp_attempt": 7
+      },
+      "episodes_with_close_cmd_near_cube": 13,
+      "mean_close_cmd_fraction": 0.15015578224148848,
+      "failed_min_hand_cube_m": 0.003084405092522502,
+      "failed_median_closest_m": 0.006814874708652496,
+      "rollout_wall_time_s": 153.8,
+      "rollout_launch_wall_s": 167.6,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 189.8,
+      "train_peak_vram_mb": 742.8,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_both_s1__heldout_interp__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/vis_both_s1__heldout_interp__none__replan/episode01_success.mp4"
+      ]
+    },
+    {
+      "run": "vis_both_s1",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 1,
+      "best_step": 2500,
+      "best_val_l1": 0.023434008758964515,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 5,
+        "no_grasp_attempt": 15
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.008648289367556572,
+      "failed_median_closest_m": 0.022325467318296432,
+      "rollout_wall_time_s": 270.5,
+      "rollout_launch_wall_s": 283.6,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 189.8,
+      "train_peak_vram_mb": 742.8,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_both_s1__heldout_far__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/vis_both_s1__heldout_far__none__replan/episode01_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "vis_both_s2",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 2,
+      "best_step": 2750,
+      "best_val_l1": 0.02685464966395995,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 2,
+        "no_grasp_attempt": 18
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.006967546418309212,
+      "failed_median_closest_m": 0.01261779386550188,
+      "rollout_wall_time_s": 248.9,
+      "rollout_launch_wall_s": 262.2,
+      "rollout_peak_gpu_mib": 3156,
+      "train_time_s": 188.0,
+      "train_peak_vram_mb": 742.8,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_both_s2__heldout_interp__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/vis_both_s2__heldout_interp__none__replan/episode05_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "vis_both_s2",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 2,
+      "best_step": 2750,
+      "best_val_l1": 0.02685464966395995,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 11,
+        "no_grasp_attempt": 9
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.004965863656252623,
+      "failed_median_closest_m": 0.06480476260185242,
+      "rollout_wall_time_s": 261.2,
+      "rollout_launch_wall_s": 274.8,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 188.0,
+      "train_peak_vram_mb": 742.8,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_both_s2__heldout_far__none__replan/episode00_no_grasp_attempt.mp4",
+        "outputs/videos/vis_both_s2__heldout_far__none__replan/episode04_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "vis_wrist_s0",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 0,
+      "best_step": 3000,
+      "best_val_l1": 0.04273992782857215,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 15,
+        "no_grasp_attempt": 5
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.010255235247313976,
+      "failed_median_closest_m": 0.0642707422375679,
+      "rollout_wall_time_s": 246.8,
+      "rollout_launch_wall_s": 260.2,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 123.4,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_wrist_s0__heldout_interp__none__replan/episode00_never_approached.mp4",
+        "outputs/videos/vis_wrist_s0__heldout_interp__none__replan/episode06_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "vis_wrist_s0",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 0,
+      "best_step": 3000,
+      "best_val_l1": 0.04273992782857215,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 20
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.09894946962594986,
+      "failed_median_closest_m": 0.1572401449084282,
+      "rollout_wall_time_s": 238.5,
+      "rollout_launch_wall_s": 251.8,
+      "rollout_peak_gpu_mib": 3125,
+      "train_time_s": 123.4,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_wrist_s0__heldout_far__none__replan/episode00_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "vis_wrist_s1",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 1,
+      "best_step": 2500,
+      "best_val_l1": 0.044688178145711833,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 14,
+        "no_grasp_attempt": 6
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.009796204045414925,
+      "failed_median_closest_m": 0.0746084675192833,
+      "rollout_wall_time_s": 235.1,
+      "rollout_launch_wall_s": 248.1,
+      "rollout_peak_gpu_mib": 3125,
+      "train_time_s": 122.2,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_wrist_s1__heldout_interp__none__replan/episode00_never_approached.mp4",
+        "outputs/videos/vis_wrist_s1__heldout_interp__none__replan/episode04_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "vis_wrist_s1",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 1,
+      "best_step": 2500,
+      "best_val_l1": 0.044688178145711833,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 20
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0,
+      "failed_min_hand_cube_m": 0.08479756861925125,
+      "failed_median_closest_m": 0.16593517363071442,
+      "rollout_wall_time_s": 233.8,
+      "rollout_launch_wall_s": 247.1,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 122.2,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_wrist_s1__heldout_far__none__replan/episode00_never_approached.mp4"
+      ]
+    },
+    {
+      "run": "vis_wrist_s2",
+      "spawn": "heldout_interp",
+      "ablate": "none",
+      "train_seed": 2,
+      "best_step": 2750,
+      "best_val_l1": 0.04311878736739656,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 17,
+        "no_grasp_attempt": 3
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0768,
+      "failed_min_hand_cube_m": 0.01542507205158472,
+      "failed_median_closest_m": 0.09053307771682739,
+      "rollout_wall_time_s": 238.3,
+      "rollout_launch_wall_s": 252.0,
+      "rollout_peak_gpu_mib": 3140,
+      "train_time_s": 123.6,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_wrist_s2__heldout_interp__none__replan/episode00_never_approached.mp4",
+        "outputs/videos/vis_wrist_s2__heldout_interp__none__replan/episode02_no_grasp_attempt.mp4"
+      ]
+    },
+    {
+      "run": "vis_wrist_s2",
+      "spawn": "heldout_far",
+      "ablate": "none",
+      "train_seed": 2,
+      "best_step": 2750,
+      "best_val_l1": 0.04311878736739656,
+      "episodes": 20,
+      "successes": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16113012549493322
+      ],
+      "categories": {
+        "never_approached": 20
+      },
+      "episodes_with_close_cmd_near_cube": 0,
+      "mean_close_cmd_fraction": 0.0052,
+      "failed_min_hand_cube_m": 0.07892489433288574,
+      "failed_median_closest_m": 0.1681492030620575,
+      "rollout_wall_time_s": 237.4,
+      "rollout_launch_wall_s": 251.1,
+      "rollout_peak_gpu_mib": 3060,
+      "train_time_s": 123.6,
+      "train_peak_vram_mb": 567.2,
+      "observation_mode": "visual",
+      "privileged_inputs": [],
+      "videos": [
+        "outputs/videos/vis_wrist_s2__heldout_far__none__replan/episode00_never_approached.mp4"
+      ]
+    }
+  ]
+}

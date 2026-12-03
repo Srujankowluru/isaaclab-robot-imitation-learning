@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isaaclab_il"
+version = "0.1.0"
+description = "Isaac Lab -> LeRobot dataset -> ACT imitation-learning pipeline for a simulated Franka arm (offline part runs without Isaac Sim)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.7,<2.16",
+    "torchvision>=0.22,<0.30",
+    "lerobot[dataset]==0.7.0",
+    "h5py>=3.10",
+    "numpy>=2.0,<2.3",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "mypy>=1.10",
+    "types-PyYAML",
+    "pre-commit>=3.7",
+]
+
+[tool.setuptools.packages.find]
+include = ["configs*", "dataset*", "policy*", "simulation*", "tests*"]
+
+[tool.setuptools.package-data]
+configs = ["*.yaml"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+extend-exclude = [".venv", "env_isaaclab", "data", "outputs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+# E501 (line length) is handled by the formatter; the simulation scripts keep long Isaac Lab lines.
+ignore = ["E501", "B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"simulation/*" = ["E402"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+check_untyped_defs = false
+warn_unused_ignores = false
+no_implicit_optional = true
+exclude = ["^env_isaaclab/", "^\\.venv/", "^data/", "^outputs/"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

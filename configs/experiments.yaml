@@ -1,0 +1,89 @@
+# Visual-policy experiments for the Franka lift (docs/visual_policy_experiments.md).
+#
+# STATUS (2026-12-02): PARTLY RUN. Executed: the `priv_state`, `vis_table`, `vis_both` and `vis_wrist` headline runs
+# (3 seeds each, `heldout_interp` and `heldout_far`, 20 episodes), closed-loop traces for every headline checkpoint
+# (`heldout_interp`), and the `black`, `other_scene` and `swap_cameras` image ablations for `vis_both` seeds 0 and 1.
+# Results: outputs/metrics/experiments/ and docs/PHASE2_FINAL_REPORT.md.
+# NOT RUN: the `vis_both_abs` action-representation runs, the augmentation runs (`_light`, `_cam`, `_clutter`, `_aug`), the
+# chunk-length runs (`c1`, `c10`, `c50`), the `scene_variation` runs, and the `camera_swap` and image ablations for seed 2.
+# Nothing here has been committed or pushed.
+#
+# Every run trains on the same demonstrations (data/raw/sim_lift_visual_demos.hdf5, cube spawned in
+# `spawn: train`), the same labels, the same split and the same step budget. A group varies ONE factor
+# from the base run. Seeds repeat every run so a difference can be compared with run-to-run noise.
+
+defaults:
+  steps: 3000
+  seeds: [0, 1, 2]
+  rollout_episodes: 20
+  env_seed: 1000              # cube-position seed for rollouts; collection used a different seed
+  policy: {chunk_size: 20, n_action_steps: 1}
+  action_repr: eef_relative
+  augment: {}                 # no augmentation unless a run says so
+
+# Image augmentation presets (policy/augment.py).
+augmentation_presets:
+  lighting: {brightness: 0.35, contrast: 0.35, saturation: 0.3, color_gain: 0.1}
+  camera:   {shift_px: 6.0, rotate_deg: 4.0, scale: 0.05}
+  clutter:  {distractors: 3, distractor_max_frac: 0.12}
+  full:     {brightness: 0.35, contrast: 0.35, saturation: 0.3, color_gain: 0.1, shift_px: 6.0, rotate_deg: 4.0, scale: 0.05, distractors: 3, noise_std: 0.02}
+
+runs:
+  # --- 1. privileged state vs vision: the headline comparison --------------------------------------
+  priv_state:      {group: privileged_vs_visual, profile: lift_priv_state}
+  vis_table:       {group: privileged_vs_visual, profile: lift_vis_table}
+  vis_both:        {group: privileged_vs_visual, profile: lift_vis_both, base: true}
+
+  # --- 2. cameras: table only, wrist only, both ----------------------------------------------------
+  vis_wrist:       {group: cameras, profile: lift_vis_wrist}
+  # vis_table and vis_both are shared with group 1
+
+  # --- 3. action representation -------------------------------------------------------------------
+  vis_both_abs:    {group: action_repr, profile: lift_vis_both, action_repr: absolute}
+  # vis_both is the eef_relative member
+
+  # --- 4. image augmentation ----------------------------------------------------------------------
+  vis_both_light:  {group: augmentation, profile: lift_vis_both, augment: lighting}
+  vis_both_cam:    {group: augmentation, profile: lift_vis_both, augment: camera}
+  vis_both_clutter: {group: augmentation, profile: lift_vis_both, augment: clutter}
+  vis_both_aug:    {group: augmentation, profile: lift_vis_both, augment: full}
+
+  # --- 5. action chunk length ---------------------------------------------------------------------
+  vis_both_c1:     {group: chunk, profile: lift_vis_both, policy: {chunk_size: 1}}
+  vis_both_c10:    {group: chunk, profile: lift_vis_both, policy: {chunk_size: 10}}
+  vis_both_c50:    {group: chunk, profile: lift_vis_both, policy: {chunk_size: 50}}
+  # vis_both is chunk 20
+
+# What each results table compares. `reference` is the run the others are differenced against.
+comparisons:
+  privileged_vs_visual: {runs: [priv_state, vis_table, vis_both], reference: priv_state}
+  cameras:              {runs: [vis_table, vis_wrist, vis_both], reference: vis_table}
+  action_repr:          {runs: [vis_both_abs, vis_both], reference: vis_both_abs}
+  augmentation:         {runs: [vis_both, vis_both_light, vis_both_cam, vis_both_clutter, vis_both_aug], reference: vis_both}
+  chunk_length:         {runs: [vis_both_c1, vis_both_c10, vis_both, vis_both_c50], reference: vis_both_c1}
+
+# Rollout conditions. `core` is run for every run; the others for the runs listed.
+rollouts:
+  core:
+    - {spawn: heldout_interp, execution: replan}            # new positions inside the training region
+    - {spawn: heldout_far,    execution: replan}            # positions outside it
+  execution:                                                # how the chunk is played back
+    runs: [vis_both, vis_both_c10, vis_both_c50]
+    conditions:
+      - {spawn: heldout_interp, execution: open_loop}
+      - {spawn: heldout_interp, execution: ensemble}
+  image_ablation:                                           # does the policy use the pixels?
+    runs: [vis_both, vis_table, vis_wrist]
+    conditions:
+      - {spawn: heldout_interp, execution: replan, ablate: black}
+      - {spawn: heldout_interp, execution: replan, ablate: other_scene}
+  camera_swap:                                              # table frame shown as wrist frame and vice versa (two-camera run only)
+    runs: [vis_both]
+    conditions:
+      - {spawn: heldout_interp, execution: replan, ablate: swap_cameras}
+  scene_variation:                                          # build-time lighting / camera changes
+    runs: [vis_both, vis_both_aug]
+    conditions:
+      - {spawn: heldout_interp, execution: replan, light_intensity: 1200}
+      - {spawn: heldout_interp, execution: replan, light_intensity: 6000}
+      - {spawn: heldout_interp, execution: replan, table_cam_shift: [0.0, 0.05, 0.0]}
