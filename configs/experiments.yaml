@@ -1,12 +1,13 @@
 # Visual-policy experiments for the Franka lift (docs/visual_policy_experiments.md).
 #
-# STATUS (2026-12-02): PARTLY RUN. Executed: the `priv_state`, `vis_table`, `vis_both` and `vis_wrist` headline runs
+# STATUS (2026-12-03): PARTLY RUN. Executed: the `priv_state`, `vis_table`, `vis_both` and `vis_wrist` headline runs
 # (3 seeds each, `heldout_interp` and `heldout_far`, 20 episodes), closed-loop traces for every headline checkpoint
 # (`heldout_interp`), and the `black`, `other_scene` and `swap_cameras` image ablations for `vis_both` seeds 0 and 1.
+# The six two-seed ablation result files were verified complete in docs/STEP2_VISUAL_ABLATION_ANALYSIS.md.
 # Results: outputs/metrics/experiments/ and docs/PHASE2_FINAL_REPORT.md.
 # NOT RUN: the `vis_both_abs` action-representation runs, the augmentation runs (`_light`, `_cam`, `_clutter`, `_aug`), the
-# chunk-length runs (`c1`, `c10`, `c50`), the `scene_variation` runs, and the `camera_swap` and image ablations for seed 2.
-# Nothing here has been committed or pushed.
+# chunk-length runs (`c1`, `c10`, `c50`), the `scene_variation` runs, and the camera/image ablations for seed 2.
+# This block records experiment execution status; it is not a statement about Git commit or push status.
 #
 # Every run trains on the same demonstrations (data/raw/sim_lift_visual_demos.hdf5, cube spawned in
 # `spawn: train`), the same labels, the same split and the same step budget. A group varies ONE factor
