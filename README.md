@@ -40,7 +40,9 @@ Three seeds per camera profile, held-out cube spawns. Full write-up: [`docs/PHAS
 | `vis_table` / `vis_wrist` | 0/60 | Single view not enough here |
 | `vis_both` | **22/60** | Only setup that lifts on held-out poses |
 
-Image ablations on `vis_both` (black / other-scene / swap cameras) collapse success — the policy is using the images, not ignoring them. Gripper analysis: many near-misses hover a few mm above the cube without closing. Details in `docs/STEP1_GRIPPER_FAILURE_ANALYSIS.md` and `docs/STEP2_VISUAL_ABLATION_ANALYSIS.md`.
+Image ablations show that the dual-camera policy is sensitive to its visual inputs, but they do not by themselves prove accurate object localisation from pixels. In the verified two-seed ablation campaign, black and non-live other-scene images reduced success to **0/20 for both seeds**. Swapping camera inputs reduced seed 0 from **9/20 to 0/20** and seed 1 from **13/20 to 4/20**. The seed-1 normal-image result varied across reruns (13/20 in the headline file, 11/20 in later repeats), so treat per-seed rates as diagnostic rather than precise estimates. See [`docs/STEP2_VISUAL_ABLATION_ANALYSIS.md`](docs/STEP2_VISUAL_ABLATION_ANALYSIS.md) for the protocol and limitations.
+
+Gripper analysis: many near-misses hover a few mm above the cube without closing. Details in [`docs/STEP1_GRIPPER_FAILURE_ANALYSIS.md`](docs/STEP1_GRIPPER_FAILURE_ANALYSIS.md).
 
 <p align="center">
   <img src="assets/evaluation_vision.png" width="48%" alt="Vision eval plot">
